@@ -6,7 +6,7 @@ return [
             'default' => 'data/logs/default_log',
         ],
     ],
-    'error_log' => '/proc/self/fd/2',
+    'error_log' => 'data/logs/error_log',
     'error_reporting' => -1,
     'display_errors' => false,
 ];
